@@ -6,7 +6,7 @@ Play the demo of **Procedural Village Generator**, an Unreal Engine plugin by he
 
 - [Latest release](../../releases/latest): `VillageDemo-Win64.zip`, for Windows 10 or 11, 64-bit.
 - Unzip it anywhere and run `VillageDemo.exe`.
-- The demo shows the plugin's version 1.0.0, the same one sold on Fab.
+- The demo shows the plugin's version 1.1.0, the same one sold on Fab.
 
 ## Controls
 
@@ -20,6 +20,7 @@ Play the demo of **Procedural Village Generator**, an Unreal Engine plugin by he
 | A new village in the next style | N | Menu |
 | Its places and areas | Tab, O | Y |
 | Glints on what you can use | H | D-pad left |
+| Night or day | T | B |
 | Controls card | I | D-pad down |
 | Guide | G | D-pad right |
 | Start over | R, twice | D-pad up, twice |
