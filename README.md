@@ -1,12 +1,13 @@
-# Procedural Village Generator: playable demo
+# Procedural Village Generator · Windows demo
 
-Play the demo of **Procedural Village Generator**, an Unreal Engine plugin by heyheythere, before you buy it.
+Follow a villager through town. Open the plan to find the inn, then try another seed at the waystone.
 
 ## Download
 
-- [Latest release](../../releases/latest): `VillageDemo-Win64.zip`, for Windows 10 or 11, 64-bit.
-- Unzip it anywhere and run `VillageDemo.exe`.
-- The demo shows the plugin's version 1.1.0, the same one sold on Fab.
+[Get the 64-bit Windows demo](https://github.com/heyheythere-games/village-generator-demo/releases/latest) for Windows 10 or 11.
+Extract **VillageDemo-Win64.zip** and run **VillageDemo.exe**.
+
+This demo shows version 1.2.1. The version available on Fab may differ while updates are under review.
 
 ## Controls
 
@@ -28,5 +29,4 @@ Play the demo of **Procedural Village Generator**, an Unreal Engine plugin by he
 
 ## More
 
-- Guide: https://heyheythere.com/docs/village-generator/
-- Support: spyridwn.pd@gmail.com
+[Illustrated guide](https://heyheythere.com/docs/village-generator/) · [Support](mailto:spyridwn.pd@gmail.com)
